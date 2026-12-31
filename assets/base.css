@@ -33,6 +33,14 @@ main button:not(.btn):active{scale:.97}
 .hours .t{white-space:nowrap}
 p>a[target=_blank]{display:inline-flex;align-items:center;min-height:2.75rem}
 [data-status]{font-weight:700}
+main .lg.lg,header .lg{width:clamp(4.4rem,7.5vw,6.6rem)!important;height:clamp(4.4rem,7.5vw,6.6rem)!important;max-height:none;object-fit:contain!important;object-position:50% 50%!important;padding:.45rem;border-radius:min(var(--r),1.2rem);flex:none}
+.hero:has(>.lg){position:relative}
+.hero>.lg.lg{position:absolute;z-index:4;top:.8rem;left:.8rem;right:auto;margin:0}
+.real{padding:clamp(3.5rem,8vw,6rem) 1.25rem}
+.real h2,.real ul{max-width:72rem;margin-inline:auto}.real h2{margin-bottom:1.8rem}
+.real ul{display:grid;gap:1.4rem}
+.real img{width:100%;object-fit:cover}
+.real figcaption{margin-top:.6rem;font-weight:700}
 .credit{font-size:.9rem}
 :focus-visible{outline:3px solid var(--focus,#16181d);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){@media(min-width:1800px){html{font-size:clamp(16px,1.12vw,24px)}}

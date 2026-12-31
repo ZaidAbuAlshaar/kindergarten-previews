@@ -28,3 +28,5 @@ h1,h2,h3{font-family:"Readex Pro",sans-serif;font-weight:700}h2{font-size:clamp(
 footer{background:#2f4a22;color:#fff;padding:2rem 1.25rem;text-align:center}
 @media(max-width:760px){.hero>img{object-position:43% 50%}.hero{padding:.9rem}.hero .sign{padding:1.6rem;margin:0;width:100%}.stops{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:1rem}.stops button{flex:0 0 8.6rem;scroll-snap-align:center}.know,.end{grid-template-columns:1fr}.road{margin-top:6rem;height:7rem}}
 @media(max-width:1000px){.hours li{font-size:.95rem;gap:.4rem}}
+.real ul{grid-template-columns:1fr 1fr;max-width:60rem}.real figure{background:#fff7dc;border-radius:.9rem;padding:.7rem}.real img{border-radius:.5rem;aspect-ratio:1}
+@media(max-width:760px){.real ul{grid-template-columns:1fr 1fr;gap:1rem}.real figure{padding:.4rem}}

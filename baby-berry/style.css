@@ -30,3 +30,6 @@ footer{border-top:2px solid #6d2a93;padding:2rem 0}
 @media(max-width:760px){.bush{grid-template-columns:1fr 1fr;gap:.4rem 1.2rem}.cell{min-height:9.4rem}.fact b{font-size:1rem}}
 @media(max-width:760px){.hero{min-height:0}.pick{padding-top:2rem}}
 @media(max-height:500px) and (orientation:landscape) and (max-width:1000px){.hero img{width:26rem}}
+.real ul{grid-template-columns:1fr 1.5fr;align-items:center;gap:2.5rem}.real img{border-radius:1.6rem;aspect-ratio:16/10}.real li:first-child img{border-radius:50%;aspect-ratio:1}.real li:first-child figcaption{text-align:center}
+.hero>.lg.lg{border-radius:50%;padding:0}
+@media(max-width:760px){.hero>.lg.lg{top:5.2rem}.real ul{grid-template-columns:1fr 1fr;gap:1rem}.real ul{grid-template-columns:1fr}.real li:first-child{padding-inline:2.5rem}}

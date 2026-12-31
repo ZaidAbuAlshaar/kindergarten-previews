@@ -32,3 +32,6 @@ h1,h2{font-family:Zain,sans-serif;font-weight:800;line-height:1.35}h2{font-size:
 footer{background:#0d2b52;color:#fff;padding:2rem 0}
 @media(max-width:760px){.hero img{height:calc(100svh - 6rem);object-position:26% 100%}.hero h1{font-size:5.6rem}.body{grid-template-columns:1fr 1fr}.win span.g{aspect-ratio:1.1}.two .wrap{grid-template-columns:1fr}.trail img{width:6.4rem;left:calc(90% - 3.2rem)}.path{border-radius:50% 50% 0 0/3.5rem 3.5rem 0 0;padding-top:4.5rem}}
 @media(max-height:500px) and (orientation:landscape) and (max-width:1000px){.hero img{height:58vw}.hero h1{font-size:5rem}.hero .btn{bottom:auto;top:calc(100svh - 7rem)}}
+.real ul{grid-template-columns:2.2fr 1fr}.real img{height:29rem;border:.5rem solid #ffd84a;border-radius:.4rem}
+.hero>.lg.lg{width:12rem!important;height:5.4rem!important}
+@media(max-width:760px){.hero>.lg.lg{width:8.4rem!important;height:3.9rem!important;top:7rem}.real ul{grid-template-columns:1fr 1fr;gap:1rem}.real ul{grid-template-columns:1fr}.real img{height:auto}.real li:nth-child(2) img{height:24rem;object-position:50% 30%}}
