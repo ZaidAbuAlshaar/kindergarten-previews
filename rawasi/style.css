@@ -28,3 +28,4 @@ h1,h2,h3{font-weight:900}h2{font-size:clamp(1.9rem,4.4vw,3.2rem)}
 .ask{display:grid;grid-template-columns:.8fr 1fr;gap:3rem;padding-block:clamp(3.5rem,7vw,6rem)}
 footer{background:#3f120c;color:#fff;padding-block:2rem}
 @media(max-width:760px){.hero .t{display:block;inset-inline-start:1.25rem}.hero img{height:calc(100svh - 6rem);object-position:52% 100%}.rate,.day .g,.ask{grid-template-columns:1fr}.day .l{padding-bottom:0}.track li{min-height:17rem}.ask{gap:1rem}.map{margin-inline:-1.25rem;width:calc(100% + 2.5rem)}}
+@media(max-height:500px) and (orientation:landscape) and (max-width:1000px){.hero img{height:58vw}}

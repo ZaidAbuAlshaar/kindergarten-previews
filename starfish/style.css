@@ -11,7 +11,7 @@ h1,h2,h3{font-weight:800}h2{font-size:clamp(1.8rem,4vw,3rem)}
 .shop{background:#e9c79c;color:#0b2f4c;padding-block:3.5rem 4.5rem;--focus:#0b2f4c}
 .shelf{display:grid;grid-template-columns:repeat(5,1fr);margin-top:2.2rem;border-bottom:1.1rem solid #b5753a;box-shadow:0 .5rem 0 #8a5526;align-items:end}
 .shelf button{background:none;border:0;padding:.4rem .4rem 0;display:flex;flex-direction:column;align-items:center;gap:.5rem;font-weight:800}
-.shelf img{height:clamp(5.5rem,12vw,10rem);width:auto;object-fit:contain;transition:transform .2s}.shelf button:hover img{transform:translateY(-.4rem) rotate(-3deg)}
+.shelf img{height:clamp(5.5rem,12vw,10rem);width:auto;object-fit:contain;transition:transform .2s}@media(hover:hover) and (pointer:fine){.shelf button:hover img{transform:translateY(-.4rem) rotate(-3deg)}}
 .shelf span{background:#fff;padding:.1rem .8rem;margin-bottom:.5rem}
 .till{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;margin-top:2.2rem}
 .till .say{flex:1 1 18rem;font-size:1.35rem;font-weight:800;min-height:2.2em;line-height:1.5}

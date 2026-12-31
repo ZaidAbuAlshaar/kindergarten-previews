@@ -14,5 +14,16 @@
   c.addEventListener('pointermove', e => { if (!last) return; for (const v of (e.getCoalescedEvents?.() || [e])) { const p = at(v); line(last, p); last = p; } });
   ['pointerup', 'pointercancel'].forEach(n => c.addEventListener(n, () => { last = null; }));
   bs.forEach(b => b.addEventListener('click', () => { col = b.dataset.c; bs.forEach(o => o.setAttribute('aria-pressed', o === b)); }));
-  document.querySelector('.wipe').addEventListener('click', () => x.clearRect(0, 0, c.width, c.height));
+  let auto = 0;
+  document.querySelector('.wipe').addEventListener('click', () => { cancelAnimationFrame(auto); x.clearRect(0, 0, c.width, c.height); });
+  // خط بنرسم لحاله تحت الاسم أول ما تفتح الصفحة، عشان يبين إنه الصورة بترسموا عليها
+  if (!KG.calm) document.fonts.ready.then(() => setTimeout(() => { if (last) return;
+    const h = document.querySelector('.words h1'), q = document.createRange(); q.selectNodeContents(h);
+    const r = q.getBoundingClientRect(), o = c.getBoundingClientRect(), y = r.bottom - o.top + 14, t0 = performance.now(); let p = null;
+    const step = t => { if (last) return; const k = Math.min(1, (t - t0) / 1100), e = 1 - Math.pow(1 - k, 3), now = [r.right - o.left - e * r.width, y + Math.sin(e * 15) * 7];
+      const was = col; col = '#c8261e'; if (p) line(p, now); col = was; p = now; if (k < 1) auto = requestAnimationFrame(step); };
+    auto = requestAnimationFrame(step); }, 500));
+  // قطع البازل بتركب ببعض
+  const G = [[0, -34], [30, -24], [-30, -24], [30, 28], [-30, 28]];
+  KG.enter(document.querySelector('.puz'), document.querySelectorAll('.puz li'), i => ({ opacity: 0, translate: `${G[i][0]}px ${G[i][1]}px`, rotate: i % 2 ? '3deg' : '-3deg' }), { d: 650, gap: 80 });
 })();

@@ -23,6 +23,13 @@
   };
   status(); setInterval(status, 60000);
   window.KG = { H, D, fmt, now, calm: matchMedia('(prefers-reduced-motion: reduce)').matches };
+  // حركة لمرة وحدة لما يوصل الزائر للقسم. مع «تقليل الحركة» كل إشي بضل بمكانه وظاهر
+  KG.seen = (box, fn, at = .25) => { if (KG.calm) return;
+    new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { o.disconnect(); fn(); } }, { threshold: at }).observe(box); };
+  KG.enter = (box, items, from, { d = 520, gap = 60, at = .15, ease = 'cubic-bezier(.23,1,.32,1)' } = {}) => { if (KG.calm) return;
+    items = [...items]; items.forEach(x => { x.style.opacity = 0; });
+    KG.seen(box, () => items.forEach((x, i) => { x.style.opacity = '';
+      x.animate([{ ...(typeof from === 'function' ? from(i) : from), offset: 0 }], { duration: d, delay: i * gap, easing: ease, fill: 'backwards' }); }), at); };
 
   const f = document.querySelector('.vform');
   if (!f) return;

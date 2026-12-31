@@ -7,4 +7,6 @@
     if (!KG.calm) i.animate([{ transform: 'translateY(-60px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, easing: 'cubic-bezier(.3,1.5,.5,1)' });
     s.textContent = `حطيتوا ${x.dataset.n}. بالسلة ${N[n]}.`; }));
   p.addEventListener('click', () => { c.textContent = ''; p.disabled = true; s.textContent = 'السلة فاضية.'; b[0].focus({ preventScroll: true }); });
+  // أيام الدوام بتطلع زي الفقاعات
+  KG.enter(document.querySelector('.hours'), document.querySelectorAll('.hours li'), i => ({ opacity: 0, translate: `${i % 2 ? 14 : -14}px 70px`, scale: .9 }), { d: 900, gap: 75 });
 })();

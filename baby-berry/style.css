@@ -10,7 +10,7 @@ h1,h2,h3{font-family:Lemonada,Mada,sans-serif;font-weight:700;line-height:1.5}h2
 .patch{position:relative;display:grid;grid-template-columns:1fr 15rem;gap:2rem;align-items:end;margin-top:1.5rem}
 .bush{display:flex;flex-wrap:wrap;gap:1rem 2.2rem;justify-content:center;min-height:23rem;align-content:center}
 .bush button{background:none;border:0;padding:.3rem;transition:transform .2s;transform:translateY(var(--y)) rotate(var(--a))}
-.bush button:hover{transform:translateY(calc(var(--y) - .4rem)) rotate(0)}
+@media(hover:hover) and (pointer:fine){.bush button:hover{transform:translateY(calc(var(--y) - .4rem)) rotate(0)}}
 .bush img{width:clamp(5rem,10vw,8rem);height:auto}
 .bush button[disabled]{visibility:hidden}
 .bk{text-align:center;position:sticky;bottom:1rem}.bk img{width:100%;max-width:14rem;margin:auto}
@@ -28,3 +28,5 @@ footer{border-top:2px solid #6d2a93;padding:2rem 0}
 .bush{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem 1.6rem;min-height:0}.cell{display:grid;place-items:center;min-height:11rem}.cell>*{grid-area:1/1}
 .fact{border-top:.35rem solid var(--c);padding-top:.7rem;line-height:1.5;width:100%}.fact b{display:block;font:700 1.1rem/1.7 Lemonada}
 @media(max-width:760px){.bush{grid-template-columns:1fr 1fr;gap:.4rem 1.2rem}.cell{min-height:9.4rem}.fact b{font-size:1rem}}
+@media(max-width:760px){.hero{min-height:0}.pick{padding-top:2rem}}
+@media(max-height:500px) and (orientation:landscape) and (max-width:1000px){.hero img{width:26rem}}

@@ -8,4 +8,10 @@
     tint.style.setProperty('--t', mix(h)); sc.classList.toggle('night', h >= 19); const t = KG.H[0], open = h >= t[0] && h < t[1];
     o.textContent = `الساعة ${KG.fmt(h)}، الحضانة ${open ? 'مفتوحة' : 'مسكرة'}`; r.setAttribute('aria-valuetext', o.textContent); };
   r.addEventListener('input', draw); new ResizeObserver(draw).observe(sc); sun.addEventListener('load', draw); draw();
+  // شروق: الشمس بتطلع من الـ6 للـ10 أول ما تفتح الصفحة، وبتوقف إذا الزائر مسك الشريط
+  if (!KG.calm) { let held = false, t0; ['pointerdown', 'keydown', 'input', 'focus'].forEach(n => r.addEventListener(n, () => { held = true; }));
+    o.setAttribute('aria-live', 'off'); r.step = 'any'; r.value = 6; draw();
+    const end = () => { r.step = .5; r.value = Math.round(r.value * 2) / 2; draw(); o.removeAttribute('aria-live'); };
+    const up = t => { t0 ??= t; if (held) return end(); const k = Math.min(1, (t - t0) / 2000); r.value = 6 + 4 * (1 - Math.pow(1 - k, 3)); draw(); k < 1 ? requestAnimationFrame(up) : end(); };
+    requestAnimationFrame(up); }
 })();
