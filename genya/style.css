@@ -1,0 +1,30 @@
+body{background:#7fb25e;color:#22301c;font-family:"Readex Pro",sans-serif;font-size:1.05rem;--r:.9rem;--focus:#22301c}
+h1,h2,h3{font-family:"Readex Pro",sans-serif;font-weight:700}h2{font-size:clamp(1.8rem,4vw,2.8rem)}
+.sign{background:#fff6d6;border-radius:.9rem;outline:3px dashed #d8879b;outline-offset:-.75rem;padding:clamp(1.8rem,4vw,2.8rem)}
+.btn{background:#b52f5b;color:#fff;border-radius:.9rem}.btn:hover{background:#982249}
+.hero{position:relative;min-height:calc(100dvh - 2.2rem);display:flex;align-items:flex-end;padding:1.25rem}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%}
+.hero .sign{position:relative;max-width:27rem;margin-inline-start:clamp(0rem,3vw,3rem);margin-bottom:clamp(.5rem,4vh,3rem)}
+.hero h1{font-size:clamp(3.2rem,7vw,5.2rem);line-height:1;color:#b52f5b;direction:ltr;text-align:right}
+.hero p{margin:.7rem 0 1.2rem;font-size:1.1rem}
+.trip{padding-block:4rem 0;overflow:hidden}
+.trip>h2,.trip>p{padding-inline:1.25rem;max-width:70rem;margin-inline:auto}
+.road{position:relative;margin-top:7.5rem;background:#4a4d55;height:8.5rem;border-block:.8rem solid;border-image:repeating-linear-gradient(90deg,#fff 0 2.4rem,#f3c63b 2.4rem 4.8rem) 12}
+.road::before{content:"";position:absolute;inset-inline:0;top:calc(50% - .2rem);height:.4rem;background:repeating-linear-gradient(90deg,#fff 0 2.2rem,transparent 2.2rem 4.4rem)}
+.bus{position:absolute;z-index:2;bottom:1.4rem;width:clamp(9rem,17vw,13.5rem);left:0;transform:translateX(var(--x,78vw));transition:transform 1.1s cubic-bezier(.5,0,.2,1)}
+.stops{display:grid;grid-template-columns:repeat(5,1fr);max-width:76rem;margin:auto;padding:1rem 1.25rem 0;gap:.6rem}
+.stops button{background:#2f5f9e;color:#fff;border:.3rem solid #fff;border-radius:.9rem;padding:.7rem .4rem;font-weight:700;line-height:1.35;transition:transform .2s}
+.stops button[aria-pressed=true]{background:#f3c63b;color:#22301c;transform:translateY(-.35rem)}
+.board{max-width:44rem;margin:2rem auto 0;padding:0 1.25rem;text-align:center;min-height:7.5rem}.board h3{font-size:1.8rem}.board p{font-size:1.1rem}
+.know{display:grid;grid-template-columns:1.1fr .9fr;gap:1.5rem;max-width:76rem;margin:auto;padding:3.5rem 1.25rem}
+.five{background:#b52f5b;color:#fff;border-radius:.9rem;padding:clamp(1.8rem,4vw,3rem);outline:3px dashed #ffc6d4;outline-offset:-.75rem;--focus:#fff}
+.five b{font:700 clamp(6rem,14vw,10rem)/.95 "Readex Pro"}.five .stars{color:#ffd84d;display:flex;justify-content:flex-end;margin:.6rem 0}
+.five p{margin-top:.6rem;max-width:40ch}
+.hours{margin:1rem 0}.hours li{padding:.28rem 0}.hours .today{font-weight:700;color:#982249}
+.map{height:26rem;filter:none}
+.end{max-width:76rem;margin:auto;padding:0 1.25rem 4rem;display:grid;grid-template-columns:.9fr 1.1fr;gap:1.5rem}
+.end .map{border-radius:.9rem;height:100%;min-height:24rem}
+.end .vform{margin-top:1.2rem}
+footer{background:#2f4a22;color:#fff;padding:2rem 1.25rem;text-align:center}
+@media(max-width:760px){.hero>img{object-position:43% 50%}.hero{padding:.9rem}.hero .sign{padding:1.6rem;margin:0;width:100%}.stops{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-block:1rem}.stops button{flex:0 0 8.6rem;scroll-snap-align:center}.know,.end{grid-template-columns:1fr}.road{margin-top:6rem;height:7rem}}
+@media(max-width:1000px){.hours li{font-size:.95rem;gap:.4rem}}

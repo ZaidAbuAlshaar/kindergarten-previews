@@ -1,0 +1,33 @@
+body{background:#fee5e8;color:#3d1f1a;font-family:Mada,sans-serif;font-size:1.2rem;--r:.15rem;--focus:#2f5b34}
+h1,h2,h3{font-family:"El Messiri",Mada,sans-serif;font-weight:700}h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+.btn{background:#2f5b34;color:#fff;border-radius:.15rem}.btn:hover{background:#234628}
+.hero{position:relative;background:#fee5e8}
+.hero img{width:100%;height:calc(100dvh - 2.2rem);object-fit:cover;object-position:50% 100%}
+.hero div{position:absolute;top:clamp(1.2rem,5vh,3.4rem);inset-inline:clamp(1.25rem,7vw,7rem);display:flex;justify-content:space-between;align-items:center;gap:2rem}
+.hero h1{font-size:clamp(3rem,7.4vw,6.4rem);line-height:1.1;color:#a3264a}
+.hero h1 em{font-style:normal;color:#2f5b34}
+.bed{background:#b9492a;color:#fff;padding:0 1.25rem;margin-top:-1px;--focus:#fff}
+.bed .in{max-width:70rem;margin:auto;padding-block:3.5rem 0}
+.bed p{max-width:46ch}
+.soil{display:grid;grid-template-columns:repeat(5,1fr);margin:2rem calc(50% - 50vw) 0;padding-inline:max(1.25rem,calc(50vw - 38rem));background:linear-gradient(transparent 0 13.5rem,#4a2a1c 13.5rem)}
+.soil button{height:19rem;border:0;background:none;color:#fff;position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding-bottom:1.3rem;font-weight:700;font-size:1.25rem}
+.soil img{position:absolute;bottom:4.4rem;height:13.5rem;width:auto;transform:scale(0);transform-origin:50% 100%;transition:transform .8s cubic-bezier(.2,1.3,.4,1)}
+.soil [aria-pressed=true] img{transform:none}
+.soil span{border-bottom:2px dashed #fff;line-height:1.5}.soil [aria-pressed=true] span{border-color:transparent}
+.hole{position:absolute;bottom:4.1rem;width:4.6rem;height:1.1rem;border-radius:50%;background:#26130b}
+.say{max-width:64rem;margin:auto;padding:clamp(4rem,10vw,8rem) 1.25rem;text-align:center}
+.say p.big{font:700 clamp(1.7rem,4vw,3.1rem)/1.5 "El Messiri"}
+.say .stars{color:#a3264a;margin-bottom:1.2rem}.say a{display:inline-block;margin-top:1.2rem}
+.marks{background:#dbe6cf}
+.marks .in{max-width:76rem;margin:auto;padding:4rem 1.25rem 0;overflow:hidden}
+.marks .hours{display:grid;grid-template-columns:repeat(7,1fr);gap:1rem;margin-top:2.2rem;align-items:end}
+.marks .hours li{flex-direction:column;justify-content:flex-start;gap:.3rem;background:#f1d3a6;color:#3d1f1a;padding:1.5rem .7rem;text-align:center;min-height:15rem;border-radius:.15rem;clip-path:polygon(50% 0,100% 1.3rem,100% 100%,0 100%,0 1.3rem);line-height:1.45;padding-top:2.2rem;transform:translateY(1.6rem)}
+.marks .hours .d{font:700 1.35rem "El Messiri"}.marks .hours .t{font-size:1.02rem}
+.marks .hours .t bdi{display:block}
+.marks .hours .off{transform:translateY(7rem)}.marks .hours .today{background:#a3264a;color:#fff;transform:translateY(0)}
+.vis{display:grid;grid-template-columns:1fr 1fr;background:#fff}
+.vis .f{padding:clamp(3rem,6vw,5.5rem) clamp(1.25rem,7vw,7rem)}
+.vis .f .vform{margin-top:1.4rem}.vis .m{display:flex;flex-direction:column}.vis .m .map{flex:1;min-height:24rem}
+.vis .m div{padding:1.6rem clamp(1.25rem,4vw,3rem);background:#2f5b34;color:#fff;--focus:#fff}.vis .m div a{margin-inline-end:1.4rem;font-weight:700;display:inline-block;padding:.35rem 0}
+footer{background:#3d1f1a;color:#fff;padding:2rem 1.25rem;text-align:center}
+@media(max-width:760px){.hero img{height:calc(100svh - 6rem);object-position:44% 100%}.hero div{flex-direction:column;align-items:flex-start;gap:.9rem}.hero h1{font-size:3.6rem}.soil{overflow-x:auto;grid-template-columns:repeat(5,8.5rem);scroll-snap-type:x proximity}.soil button{scroll-snap-align:center}.marks .in{padding-bottom:3rem}.marks .hours{grid-template-columns:1fr;gap:.45rem}.marks .hours li,.marks .hours .off,.marks .hours .today{flex-direction:row;justify-content:space-between;min-height:0;transform:none;padding:.65rem 1rem .65rem 2rem;clip-path:polygon(100% 0,100% 100%,1.1rem 100%,0 50%,1.1rem 0);align-items:center}.marks .hours .t bdi{display:inline}.marks .hours .d{font-size:1.15rem}.vis{grid-template-columns:1fr}}
